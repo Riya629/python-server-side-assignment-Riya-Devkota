@@ -1,6 +1,6 @@
 import turtle
 
-# ---- Color coding: change these to recolor each part ----
+# ---- Color coding: change these to recolor each part --------
 HEART_COLOR = "maroon"   # red
 PETAL_COLOR = "#ED93B1"   # pink
 CENTER_COLOR = "#EF9F27"  # amber
