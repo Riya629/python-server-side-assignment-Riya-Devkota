@@ -1,0 +1,6 @@
+NAME:riya
+ AGE:20
+ ADDRESS:bharatpur
+NAME:sachet
+ AGE:26
+ ADDRESS:ktm
